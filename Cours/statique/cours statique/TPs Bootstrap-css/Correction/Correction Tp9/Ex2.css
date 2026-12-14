@@ -1,0 +1,15 @@
+  div {
+    background: #2db34a;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 200px;
+    height: 200px;
+    transition-property: background, border-radius;
+    transition-duration: 1s;
+    transition-timing-function: linear;
+    
+  }
+  div:hover {
+    background: #ff7b29;
+    border-radius: 100%;
+  }

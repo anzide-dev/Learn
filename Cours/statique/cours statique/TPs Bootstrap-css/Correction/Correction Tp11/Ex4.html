@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 3</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <form class="was-validated" novalidate>
+            <fieldset>
+                <legend>Informations personnelles</legend>
+                <div class="mb-3">
+                    <label for="nom" class="form-label">Nom :</label>
+                    <input type="text" class="form-control" id="nom" placeholder="Entrez votre nom" required>
+                    <div class="invalid-feedback">
+                        Veuillez fournir un nom valide.
+                    </div>
+                    <div class="valid-feedback">
+                        Nom valide!
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="prenom" class="form-label">Prénom :</label>
+                    <input type="text" class="form-control" id="prenom" placeholder="Entrez votre prénom" required>
+                    <div class="invalid-feedback">
+                        Veuillez fournir un prénom valide.
+                    </div>
+                    <div class="valid-feedback">
+                        Prénom valide!
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="age" class="form-label">Âge :</label>
+                    <input type="number" class="form-control" id="age" placeholder="Entrez votre âge" required>
+                    <div class="invalid-feedback">
+                        Veuillez fournir un âge valide.
+                    </div>
+                    <div class="valid-feedback">
+                        Âge valide!
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">E-mail :</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enterz votre email" required>
+                    <div class="invalid-feedback">
+                        Veuillez fournir une adresse e-mail valide.
+                    </div>
+                    <div class="valid-feedback">
+                        E-mail valide!
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Genre :</label>
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" id="genre_homme" name="genre" value="homme" required>
+                        <label class="form-check-label" for="genre_homme">Homme</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="radio" class="form-check-input" id="genre_femme" name="genre" value="femme" required>
+                        <label class="form-check-label" for="genre_femme">Femme</label>
+                        <div class="invalid-feedback">
+                            Veuillez sélectionner un genre valide.
+                        </div>
+                        <div class="valid-feedback">
+                            Genre valide!
+                        </div>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Langue Parlées :</label>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="arabe" name="arabe" value="ar">
+                        <label class="form-check-label" for="arabe">Arabe</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="francais" name="francais" value="fr">
+                        <label class="form-check-label" for="francais">Français</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" class="form-check-input" id="anglais" name="anglais" value="en">
+                        <label class="form-check-label" for="anglais">Anglais</label>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="pays" class="form-label">Pays :</label>
+                    <select class="form-select" id="pays" name="pays" required>
+                        <option value="">Choisissez votre pays</option>
+                        <option value="maroc">Maroc</option>
+                        <option value="algerie">Algérie</option>
+                        <option value="tunisie">Tunisie</option>
+                        <option value="france">France</option>
+                        <option value="espagne">Espagne</option>
+                    </select>
+                    <div class="invalid-feedback">
+                        Veuillez sélectionner un pays valide.
+                    </div>
+                    <div class="valid-feedback">
+                        Pays valide!
+                    </div>
+                </div>
+                </div>
+                <div class="mb-3">
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                    <button type="reset" class="btn btn-secondary">Annuler</button>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>

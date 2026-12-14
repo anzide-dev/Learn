@@ -1,0 +1,54 @@
+<!doctype html>
+ <html>
+   <head>
+    <meta http-equiv="Content-type" content="text/html :charset=UTF-8"/>
+<style>
+  table{
+    border:solid 2px blue;
+    width:50%;
+}
+  thead{
+    background-color:silver;
+        line-height: 40px;
+    }
+  /*Coloration des trois premières lignes*/
+  table tbody>tr:nth-child(-n+3){
+  background-color:#fcc;
+}
+/*Coloration quatrième ligne*/
+table tbody>tr:nth-child(4){
+  background-color:#ffc;
+}
+/*Coloration cinquième ligne*/
+table tbody>tr:nth-child(5){
+  background-color:#cfc;
+}
+/*Coloration sixième ligne*/
+table tbody>tr:nth-child(6){
+  background-color:#cff;
+}
+/*Coloration du reste des lignes*/
+table tbody>tr:nth-child(n+7){
+  background-color:#ccf;
+}
+</style>
+    </head>
+    <body>
+      <table>
+<thead> 
+  <tr><th>Entête01</th><th>Entête02</th></tr>
+</thead>
+<tbody>
+<tr> <td>L1C1</td> <td>L1C2</td> </tr>
+<tr> <td>L2C1</td> <td>L2C2</td> </tr>
+<tr> <td>L3C1</td> <td>L3C2</td> </tr>
+<tr> <td>L4C1</td> <td>L4C2</td> </tr>
+<tr> <td>L5C1</td> <td>L5C2</td> </tr>
+<tr> <td>L6C1</td> <td>L6C2</td> </tr>
+<tr> <td>L7C1</td> <td>L7C2</td> </tr>
+<tr> <td>L8C1</td> <td>L8C2</td> </tr>
+<tr> <td>L9C1</td> <td>L9C2</td> </tr>
+</tbody>
+</table>
+    </body>
+</html>

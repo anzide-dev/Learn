@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Formulaire d'Inscription à une Formation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="mb-4">Formulaire d'Inscription à une Formation</h1>
+        <form class="was-validated" novalidate action="" method="">
+            <fieldset>
+                <legend>Informations d'Inscription</legend>
+
+                <div class="mb-3">
+                    <label for="civilite" class="form-label">Civilité :</label>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" id="mlle" name="civilite" value="Mlle" required>
+                        <label class="form-check-label" for="mlle">Mlle</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" id="mme" name="civilite" value="Mme" required>
+                        <label class="form-check-label" for="mme">Mme</label>
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" id="m" name="civilite" value="M." required>
+                        <label class="form-check-label" for="m">M.</label>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="nom" class="form-label">Nom :</label>
+                    <input type="text" class="form-control" id="nom" name="nom" placeholder="Entrez votre nom" maxlength="10" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="prenom" class="form-label">Prénom :</label>
+                    <input type="text" class="form-control" id="prenom" name="prenom" placeholder="Entrez votre prénom" maxlength="10" required>
+                </div>
+                </div>
+
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">Adresse e-mail :</label>
+                    <input type="email" class="form-control" id="email" name="email" placeholder="Entrez votre e-mail" required>
+                </div>
+
+                <div class="col-md-6">
+                    <label for="telephone" class="form-label">Téléphone :</label>
+                    <input type="tel" class="form-control" id="telephone" name="telephone" placeholder="Entrez votre numéro de téléphone" pattern="^0[567]\d{8}$" required>
+                    <span class="form-text">(ex. 0653468902)</span>
+                </div>
+                </div>
+
+              <div class="row mb-3">
+              <div class="col-md-6">
+                <label for="adresse" class="form-label">Adresse :</label>
+                <textarea class="form-control" id="adresse" name="adresse" placeholder="Entrez votre adresse" rows="4" cols="50" maxlength="30" required></textarea>
+            </div>
+            <div class="col-md-6">
+              <label for="formation" class="form-label">Formations souhaitées :</label>
+              <select class="form-select" id="formation" name="formations[]" multiple required>
+                  <option value="developpement_web">Développement Web</option>
+                  <option value="securite_informatique">Sécurité Informatique</option>
+                  <option value="bases_de_donnees">Bases de Données</option>
+                  <option value="intelligence_artificielle">Intelligence Artificielle</option>
+                  <option value="reseau_informatique">Réseau Informatique</option>
+              </select>
+              <span class="form-text">(Maintenez la touche "Ctrl" enfoncée pour sélectionner plusieurs formations)</span>
+          </div>
+          </div>
+
+          <div class="row mb-3">
+            <div class="col-md-6">
+            <label for="langues" class="form-label">Langages parlés :</label><br>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="arabe" name="langues" value="Arabe">
+                <label class="form-check-label" for="arabe">Arabe</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="francais" name="langues" value="Français">
+                <label class="form-check-label" for="francais">Français</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="anglais" name="langues" value="Anglais">
+                <label class="form-check-label" for="anglais">Anglais</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="checkbox" id="espagnol" name="langues" value="Espagnol">
+                <label class="form-check-label" for="espagnol">Espagnol</label>
+            </div>
+          </div>
+        </div>
+
+                <div class="row mb-3">
+                <div class="col-md-6">
+                    <label for="image" class="form-label">Image personnelle (JPG, PNG) :</label>
+                    <input type="file" class="form-control" id="image" name="image" accept="image/jpeg, image/png" required>
+                </div>
+              </div>
+            </fieldset>
+            <button type="submit" class="btn btn-primary">S'inscrire</button>
+            <button type="reset" class="btn btn-secondary">Annuler</button>
+        </form>
+    </div>
+</body>
+</html>

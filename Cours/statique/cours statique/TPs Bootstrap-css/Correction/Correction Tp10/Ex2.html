@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <title>Exemple d'une grille</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <!-- Notez l'utilisation du CDN Bootstrap 5 -->
+    <link href="Ex1.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                Premier niveau avec 12 colonnes
+                <div class="row">
+                    <div class="col-md-8">
+                        Second niveau avec 8 colonnes
+                        <div class="row">
+                            <div class="col-md-4">
+                                Troisième niveau avec 4 colonnes
+                            </div>
+                            <div class="col-md-6 ms-md-2">
+                                <!-- Utilisation de ms-md-2 pour le décalage à gauche -->
+                                Troisième niveau avec 6 colonnes
+                                <div class="row">
+                                    <div class="col-md-3 me-md-1">
+                                        Quatrième niveau avec 3 colonnes
+                                    </div>
+                                    <div class="col-md-5 ms-md-1">
+                                        <!-- Utilisation de ms-md-1 pour le décalage à gauche -->
+                                        Quatrième niveau avec 5 colonnes
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        Second niveau avec 4 colonnes
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

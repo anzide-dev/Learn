@@ -1,0 +1,40 @@
+body {
+   background-image: url(img1.jpg);
+}
+
+article {
+    width: 80%;
+    border-style: solid;
+    border-color: rgb(23, 24, 24);
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.circle {
+    float: left;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    margin: 20px 20px;
+}
+
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+    max-width: 100%; /* La largeur maximale de l'image est égale à la largeur du conteneur */
+}
+
+p{
+    margin: 30px 30px;
+    font-size: 20px;
+}
+
+h2{
+    font-family: 'Roboto', sans-serif;
+    color: red;
+    width: 100%;
+    margin: 10px 10px;
+}

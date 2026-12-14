@@ -1,0 +1,72 @@
+body {
+  background-color: #eee;
+  padding: 3rem;
+}
+
+.container {
+  width: 200px;
+  height: 200px;
+  border: 1px solid #f00;
+  position: relative;
+}
+
+.circle {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background-color: #00897b;
+  border-radius: 50%;
+}
+
+
+.anim-1 {
+  margin-left: 80px;
+  animation: animation-1 2s infinite alternate ease-in-out;
+}
+
+@keyframes animation-1 {
+  0% {}
+  100% {
+      margin-top: 160px;
+      background-color: #C51162;
+  }
+}
+
+.anim-2 {
+  margin-top: 160px;
+  animation: animation-2 2s infinite alternate ease-in-out;
+}
+
+@keyframes animation-2 {
+  0% {
+      background-color: #F9A825;
+  }
+  100% {
+      margin-top: 0px;
+      margin-left: 160px;
+      background-color: #42A5F5;
+  }
+}
+
+.anim-3 {
+  animation: animation-3 2s infinite alternate ease-in-out;
+}
+
+@keyframes animation-3 {
+  0% {
+      background-color: #D500F9;
+  }
+  33% {
+      margin-top: 0px;
+      margin-left: 160px;
+  }
+  66% {
+      margin-top: 160px;
+      margin-left: 0px;
+  }
+  100% {
+      margin-top: 160px;
+      margin-left: 160px;
+      background-color: #E6EE9C;
+  }
+}

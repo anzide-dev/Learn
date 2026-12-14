@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="Content-type" content="text/html; charset=UTF-8"/>
+  <title>Les sélecteurs simples</title>
+  <style>
+    #layout {
+      background-color: skyblue;
+      width: 500px;
+      margin: 5px;
+      text-align: center;
+    }
+
+    .gauche {
+      text-align: left;
+    }
+
+    .droite {
+      text-align: right;
+    }
+
+    .justifiee {
+      text-align: justify;
+    }
+
+    h2, button {
+      color: blue;
+    }
+
+    p {
+      color: red;
+    }
+
+    h2 {
+      font-size: 1.5em;
+      text-transform: capitalize;
+    }
+
+    button {
+      background-color: yellow;
+      width: 100px;
+    }
+  </style>
+</head>
+<body>
+  <div id="layout">
+    <h2>introduction au CSS</h2>
+    <p class="gauche">
+      Introduit au milieu des années 1990,
+      CSS devient couramment utilisé dans la conception de sites web et bien pris
+      en charge par les navigateurs web dans les années 2000.
+    </p>
+    <p class="droite">
+      Le CSS est un langage de style qui définit 
+      la présentation des documents HTML. 
+      Par exemple, CSS couvre les polices,
+      les couleurs, les marges, les lignes, la hauteur, la largeur,
+      les images d'arrière-plan, les positionnements évolués et bien d'autres choses.
+    </p>
+    <p class="justifiee">
+      Le but d'avoir le CSS dans vos sites
+      c'est de compenser les manques du langage HTML
+      en ce qui concerne la mise en page et la présentation
+    </p>
+    <button>En savoir plus</button>
+  </div>
+</body>
+</html>
